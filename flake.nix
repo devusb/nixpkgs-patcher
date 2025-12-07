@@ -54,7 +54,7 @@
 
           nativeBuildInputs = with pkgs; [
             bat
-          ] ++ lib.optionals stdenv.buildPlatform.isLinux [
+          ] ++ lib.optionals (!breakpointHook.meta.broken) [
             breakpointHook
           ];
 
